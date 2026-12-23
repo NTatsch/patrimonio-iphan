@@ -6,7 +6,7 @@ Investigação em dados sobre **quem está representado na memória oficial do B
 
 ```
 ├── apresentacao/
-│   └── Apresentacao_Patrimonio_IPHAN_1004.pptx   # Apresentação final (15 slides, base 1.004 bens)
+│   └── Apresentacao_Patrimonio_IPHAN.pptx  # Apresentação final (base 1.004 bens)
 ├── data/
 │   ├── 2026_05_IPHAN_T (2)_corrigido.xlsx        # Base de dados do IPHAN
 │   └── brasil_estados.geojson                    # Malha geográfica dos 27 estados
