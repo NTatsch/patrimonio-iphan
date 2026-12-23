@@ -1,4 +1,4 @@
-# Análise do Patrimônio Cultural Tombado pelo IPHAN
+# Análise do Patrimônio Material Tombado pelo IPHAN
 
 Investigação em dados sobre **quem está representado na memória oficial do Brasil**, utilizando a base padronizada de **1.004 bens tombados e classificados** por grupo social.
 
